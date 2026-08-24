@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: linear-gradient(135deg,#ff9ec4,#ffd6e8,#ffe9a8);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.container{
+    width: 90%;
+    max-width: 700px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba( 0,0,0,0.2);
+}
+h1{
+    font-size: 50px;
+    color: #ff1493;
+    margin-bottom: 15px;
+}
+.subtitle{
+    font-size: 22px;
+    color: #444;
+    margin-bottom: 25px;
+}
+.gift-box{
+    font-size: 120px;
+    animation: bounce 2s infinite;
+}
+button{
+    margin-top: 20px;
+    padding: 15px  35px;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    background:#ff1493;
+    color: white;
+    cursor: pointer;
+    transition: 3s;
+}
+button:hover{
+    transform:scale(1.1);
+    background: #ff007f;
+}
+.hidden{
+    display: none;
+}
+footer{
+    margin-top: 30px;
+    color:#666 ;
+}
+
+@keyframes bounce{
+    0%, 100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(_20px);
+    }
+}
+.balloons{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+.balloons span{
+position: absolute;
+font-size: 40px;
+animation: float 8s linear infinite;
+}
+.balloons span:nth-child(1){
+    left: 10%;
+    animation-delay: 2s;
+}
+.balloons span:nth-child(2){
+    left: 30%;
+    animation-delay: 2s;
+}
+    .balloons span:nth-child(3){
+    left: 50%;
+    animation-delay: 4s;
+}
+    .balloons span:nth-child(4){
+    left: 70%;
+    animation-delay: 1s;
+}
+.balloons span:nth-child(5){
+    left: 90%;
+    animation-delay: 3s;
+}
+@keyframes float{
+    0%{
+        transform: translateY(100vh);
+    }100%{
+        transform: translateY(_120vh);
+    }
+}
+#suprise{
+    margin-top: 30px;
+    animation: pop 1s ease;
+}
+.cake{
+    font-size: 90px;
+    margin: 20px 0;
+    animation: bounce 2s infinite;
+}
+.emojis{
+    font-size: 35px;
+    margin-top: 15px;
+}
+@keyframes pop{
+    from{
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
